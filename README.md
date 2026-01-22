@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Sinan ONA 👋
 
-<!--
-**sinanona27485-ops/sinanona27485-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an **Electrical & Electronics Engineering Student** (3rd Year) based in Turkey. I love building things that combine software code with real-world hardware.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 What I'm Working On Now
+**Adaptive Power Controlled Anti-Jamming System**
+* I am currently developing an RF system designed to control SNR (Signal-to-Noise Ratio) to protect against signal jamming.
+
+---
+
+### 🛠️ Tools I Use
+* **Coding:** Python (Engineering simulations & UI)
+* **Automation:** PLCnext Engineer
+* **Hardware:** PCB Design, Circuit Analysis, Soldering
+
+---
+
+### 📫 How to Reach Me
+* **LinkedIn:** [Connect with me here](https://www.linkedin.com/in/sinan-ona-083897360)
+* **Email:** sinanona@posta.mu.edu.tr
