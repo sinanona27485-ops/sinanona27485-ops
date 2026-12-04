@@ -1,6 +1,6 @@
 # Hi, I'm Sinan ONA 👋
 
-I am an **Electrical & Electronics Engineering Student** (3rd Year) based in Turkey. I love building things that combine software code with real-world hardware.
+I am an **Electrical & Electronics Engineering Student** (4rd Year) based in Turkey. I love building things that combine software code with real-world hardware.
 
 ---
 
